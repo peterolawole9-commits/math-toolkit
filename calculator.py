@@ -26,3 +26,9 @@ print("Division:", divide(10, 5))
 print("Exponent:", power(2, 3))
 print("Exponent:", power(5, 2))
 print("Exponent:", power(3, 4))
+
+def square_root(a):
+    return a ** 0.5
+
+
+print("Square root:", square_root(25))
