@@ -1,5 +1,5 @@
 def welcome():
-    print("Welcome to Math Toolkit!")
+    print("Welcome to Peter's Math Toolkit!")
 
 
 welcome()
